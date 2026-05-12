@@ -1,0 +1,16 @@
+Bonjour tout le monde
+Java est un langage de programmation
+Le soleil brille aujourd'hui
+Je apprends a coder en Java
+Abidjan est une belle ville
+
+Le Java est un langage de programmation créé en 1995 par Sun Microsystems
+Il est utilisé dans des millions d'applications à travers le monde
+Java fonctionne sur le principe écrire une fois exécuter partout
+Les développeurs Java sont très demandés sur le marché du travail
+La programmation orientée objet est au coeur du langage Java
+Les classes et les objets sont les éléments fondamentaux de Java
+Un programme Java est compilé en bytecode puis exécuté par la JVM
+La JVM signifie Java Virtual Machine
+Elle permet à Java de fonctionner sur tous les systèmes d'exploitation
+Android est construit en grande partie grâce au langage Java
